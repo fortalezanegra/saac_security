@@ -47,12 +47,9 @@ public class SaacSecurityApplication {
 				.ignoreIfMissing()
 				.load();
 
-		dotenv.entries().forEach(entry -> {
-			System.out.println("[dotenv] Setting " + entry.getKey() + "=" + entry.getValue());
-			System.setProperty(entry.getKey(), entry.getValue());
-		});
-
-		System.out.println("[dotenv] DB_SERVER = " + System.getProperty("DB_SERVER"));
+		dotenv.entries().forEach(entry ->
+				System.setProperty(entry.getKey(), entry.getValue())
+		);
 	}
 
 	public static void main(String[] args) {

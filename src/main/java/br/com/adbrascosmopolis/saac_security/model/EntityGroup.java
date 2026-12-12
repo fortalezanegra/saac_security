@@ -19,7 +19,7 @@ public class EntityGroup {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "groupId")
-    private Long groupId;
+    private Integer groupId;
 
     @Column(name = "name", nullable = false, unique = true, length = 100)
     private String name;
@@ -46,11 +46,11 @@ public class EntityGroup {
         this.scopeType = scopeType;
     }
 
-    public Long getGroupId() {
+    public Integer getGroupId() {
         return groupId;
     }
 
-    public void setGroupId(Long groupId) {
+    public void setGroupId(Integer groupId) {
         this.groupId = groupId;
     }
 
